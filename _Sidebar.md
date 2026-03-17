@@ -13,7 +13,7 @@
 - [[Web Implementation]]
 
 ### Features
-- [[Demo Scenario]]
+- [[Demo]]
 
 ### Engineering
 - [[Troubleshooting]]
