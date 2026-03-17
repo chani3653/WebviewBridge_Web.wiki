@@ -34,8 +34,8 @@ Native와의 통신은 WKWebView 기반의 메시지 브릿지를 통해 수행�
 |  +--------------------------------------------+  |
 |  |               Native Layer                 |  |
 |  |--------------------------------------------|  |
-|  | - TableView (로그 / 상태 확인)            |  |
-|  | - Native 기능 실행 (Toast, Storage 등)    |  |
+|  | - TableView (로그 / 상태 확인)                |  |
+|  | - Native 기능 실행 (Toast, Storage 등)        |  |
 |  +------------------------▲-------------------+  |
 |                           |                      |
 |                           | Response / Event     |
@@ -53,9 +53,9 @@ Native와의 통신은 WKWebView 기반의 메시지 브릿지를 통해 수행�
 |  +------------------------▼-------------------+  |
 |  |                 Web Layer                  |  |
 |  |--------------------------------------------|  |
-|  | - React UI (Dev Server Load)              |  |
-|  | - Bridge Wrapper                          |  |
-|  | - Request State Management                |  |
+|  | - React UI (Dev Server Load)               |  |
+|  | - Bridge Wrapper                           |  |
+|  | - Request State Management                 |  |
 |  +--------------------------------------------+  |
 |                                                  |
 +--------------------------------------------------+
