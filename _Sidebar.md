@@ -18,7 +18,6 @@
 
 ### Engineering
 - [[Troubleshooting]]
-- [[Performance & Optimization]]
 
 ### Future
 - [[Future Improvements]]
