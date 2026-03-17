@@ -19,7 +19,7 @@ iOS Native ↔ WebView 간 양방향 통신을 구현한 프로젝트입니다.
 - [[Web Implementation]]
 
 ### 🔹 Features & Demo
-- [[Demo Scenario]]
+- [[Demo]]
 
 ### 🔹 Engineering
 - [[Troubleshooting]]
