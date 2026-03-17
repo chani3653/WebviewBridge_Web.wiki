@@ -1,4 +1,4 @@
-# 🎬 Demo Scenario
+# 🎬 Demo
 
 ## Overview
 
