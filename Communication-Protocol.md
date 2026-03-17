@@ -1,9 +1,3 @@
-
----
-
-## 🔄 `Communication Protocol.md`
-
-```md
 # 🔄 Communication Protocol
 
 ## 📡 Request
